@@ -52,7 +52,7 @@ const PHOTO_FRAMES: PhotoFrame[] = [
 // CHANGE THIS TO YOUR MUSIC FILE
 // Place your audio file in /public/audio/ folder
 // Example: /audio/love-song.mp3
-const MUSIC_URL = '/audio/your-song.mp3'
+const MUSIC_URL = '/audio/love-song.mp3'
 
 export function Gallery() {
   const [isPlaying, setIsPlaying] = useState(false)
