@@ -33,7 +33,7 @@ const PHOTO_FRAMES: PhotoFrame[] = [
     id: 3,
     title: 'Laughter and Love',
     message: 'Your smile brightens my world',
-    imageUrl: '/images/photo3.jpg',
+    imageUrl: '/images/photo3.jpeg',
   },
   {
     id: 4,
